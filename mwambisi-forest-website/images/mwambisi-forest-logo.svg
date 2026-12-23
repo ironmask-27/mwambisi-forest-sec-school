@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Mwambisi Forest Secondary School Provisional Logo">
+  <!-- Provisional Institutional Emblem (Replace with official crest when available) -->
+  <path d="M60 8 L104 24 V60 C104 86 84 104 60 112 C36 104 16 86 16 60 V24 Z" fill="#1B4332" stroke="#C89B3C" stroke-width="4"/>
+  <path d="M60 15 L97 29 V59 C97 81 80 97 60 104 C40 97 23 81 23 59 V29 Z" fill="none" stroke="#C89B3C" stroke-width="1.5" stroke-opacity="0.6"/>
+  <!-- Stylized Forest Tree -->
+  <polygon points="60,26 44,48 52,48 40,64 80,64 68,48 76,48" fill="#C89B3C"/>
+  <rect x="57" y="64" width="6" height="10" fill="#C89B3C"/>
+  <!-- Open Book -->
+  <path d="M35 76 Q47.5 72 60 78 Q72.5 72 85 76 V88 Q72.5 84 60 90 Q47.5 84 35 88 Z" fill="#FFFFFF"/>
+  <line x1="60" y1="78" x2="60" y2="90" stroke="#1B4332" stroke-width="2"/>
+  <!-- Acronym -->
+  <text x="60" y="101" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="bold" fill="#FFFFFF" letter-spacing="1.5">MFSS</text>
+</svg>
